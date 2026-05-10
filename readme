@@ -1,0 +1,30 @@
+## Project: Alic3X Studio Coach
+
+**Alic3X Studio Coach** is a high-performance production assistant interface built for **Ableton Live 12 Suite** integration. It leverages a modern React stack to provide real-time AI coaching, hardware-level automation via OSC (Open Sound Control), and computer vision for studio environment analysis.
+
+---
+
+### **Key Features**
+
+* **AbletonOSC & REST Bridge:** Real-time bi-directional communication with Ableton Live using a custom bridge (targeting `127.0.0.1:11000`). It enables direct parameter manipulation (Cutoff, Threshold, Drive) and transport control (Play, Stop, Undo) from the UI.
+* **Alic3X AI Production Coach:** A specialized LLM implementation (Claude 3.5 Sonnet) configured with deep knowledge of **Rare Phonk** and **Melodic Dark Trap**. It provides instant, actionable device settings and signal chain advice in a direct "Operator" voice.
+* **Nemotron-Powered Vision:** Integrated computer vision using **Nvidia Nemotron-Nano VL**. Producers can capture their screen or studio setup via webcam to receive automated analysis of mixer states, plugin configurations, and technical troubleshooting.
+* **Dynamic Device Browser:** A filtered library of Ableton MIDI and Audio effects. Loading a device instantly maps its core parameters to the OSC control surface and triggers the Coach for genre-specific starting points.
+* **Telemetry & VU Monitoring:** Integrated level monitoring and a command terminal log that tracks all outbound OSC traffic and bridge status for debugging complex automation Level 1-3.
+
+### **Technical Architecture**
+
+| Component | Technology |
+| --- | --- |
+| **Frontend** | React 19 / Next.js / Tailwind CSS |
+| **AI Orchestration** | Vercel AI SDK / OpenRouter (Nemotron) / Anthropic (Sonnet) |
+| **Communication** | OSC over UDP / REST API Bridge |
+| **Visual Aesthetic** | Liquid Noir (Glassmorphism, High-contrast Cyan/Orange/Purple) |
+
+---
+
+### **Production Workflow Context**
+
+> **Operator Note:** Optimized for the **ColdCase** and **Devon Chesapeake** production cycles. Focuses on 808-driven textures, Memphis-style saturation (via the `Roar` device), and chromatic dark melodies.
+
+How would you like to proceed with the implementation of the **Musaix Pro** telemetry layers or the **OSC Bridge** configuration?
